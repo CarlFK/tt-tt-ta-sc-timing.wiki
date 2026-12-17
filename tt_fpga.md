@@ -13,7 +13,7 @@ Steps to put this project onto the TT FPGA Demoboard.
 1. wget/save to src/tt_um_wokwi_479633362230032385.v
 1. ../tt/tt_fpga.py configure --upload --port /dev/ttyACM3 --set-default --clockrate 1
 
-Connect scope probe to OUT3 
+Connect scope probe to OUT2 
 
 mpremote 
 
