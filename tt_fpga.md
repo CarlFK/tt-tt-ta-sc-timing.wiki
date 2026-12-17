@@ -1,7 +1,7 @@
 Steps to put this project onto the TT FPGA Demoboard.
 
 1. https://tinytapeout.com/guides/fpga-breakout/ 
-1. install tools 
+1. install tools https://github.com/CarlFK/pici/blob/main/tools/ttfpga/setup.sh
 1. one of these:
 1. `git clone https://github.com/TinyTapeout/ttsky25b-factory-test.git ftest`
 1. `git clone https://github.com/CarlFK/tt-tt-ta-sc-timing`
