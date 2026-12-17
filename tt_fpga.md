@@ -1,3 +1,5 @@
+(this page needs cleanup.  later.  maybe.)
+
 Steps to put this project onto the TT FPGA Demoboard.
 
 1. https://tinytapeout.com/guides/fpga-breakout/ 
